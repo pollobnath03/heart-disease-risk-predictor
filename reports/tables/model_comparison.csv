@@ -1,0 +1,5 @@
+Model,Best params,CV Accuracy,CV Precision,CV Recall,CV F1,CV F1 std,Tuning F1,Test Accuracy,Test Precision,Test Recall,Test F1,Test AUC,TN,FP,FN,TP
+Logistic Regression,C=3,0.7685,0.7574,0.7296,0.7429,0.0476,0.7338,0.918,0.8966,0.9286,0.9123,0.9589,30,3,2,26
+Decision Tree,"max_depth=5, min_samples_leaf=1",0.711,0.7002,0.6664,0.6806,0.0615,0.6957,0.8033,0.75,0.8571,0.8,0.8701,25,8,4,24
+Random Forest,"max_depth=3, min_samples_leaf=1, n_estimators=300",0.7233,0.7286,0.6308,0.674,0.0641,0.7263,0.9016,0.9231,0.8571,0.8889,0.9621,31,2,4,24
+SVM,"C=0.1, gamma=0.3",0.7438,0.7504,0.6573,0.6996,0.063,0.7309,0.8361,0.7812,0.8929,0.8333,0.947,26,7,3,25

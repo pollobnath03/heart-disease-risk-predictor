@@ -1,0 +1,30 @@
+[project]
+name = "heart-disease-prediction"
+version = "1.0.0"
+description = "AI-Based Heart Disease Prediction and Explainable Risk Assessment System (educational)"
+readme = "README.md"
+requires-python = ">=3.11"
+# Dependencies are pinned in requirements.txt (app) and requirements-dev.txt (development).
+
+# ---------------------------------------------------------------- pytest ----
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]          # import heart_disease / dashboard from the project root
+addopts = "-ra"
+
+# ------------------------------------------------------------------ ruff ----
+# Linter + formatter:  ruff check .   and   ruff format .
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["notebooks"]
+
+[tool.ruff.lint]
+select = [
+    "E", "W",   # pycodestyle
+    "F",        # pyflakes (unused imports, undefined names)
+    "I",        # import sorting
+    "B",        # common bugs
+    "UP",       # modern Python syntax
+    "SIM",      # simplifications
+]

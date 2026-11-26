@@ -1,0 +1,14 @@
+# Packages needed to RUN THE DASHBOARD (app.py).
+# Streamlit Community Cloud installs this file automatically.
+# Versions are pinned because the saved models (models/*.joblib) must be loaded
+# with the same scikit-learn / numpy versions they were trained with.
+# Tested with Python 3.12 on Windows; every package has a Linux wheel for 3.12.
+streamlit==1.67.0
+altair==6.3.0
+pandas==3.1.1
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+shap==0.54.1
+matplotlib==3.11.2   # draws the downloadable PDF summary

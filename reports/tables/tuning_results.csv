@@ -1,0 +1,104 @@
+Model,Parameters,Mean CV F1,Std CV F1,Rank
+Logistic Regression,C=10,0.7338,0.0576,1
+Logistic Regression,C=100,0.7338,0.0576,1
+Logistic Regression,C=3,0.7338,0.0576,1
+Logistic Regression,C=1,0.7289,0.0678,4
+Logistic Regression,C=0.3,0.724,0.0503,5
+Logistic Regression,C=0.1,0.7207,0.0413,6
+Logistic Regression,C=0.01,0.6829,0.0556,7
+Logistic Regression,C=0.001,0.1308,0.0947,8
+Decision Tree,"max_depth=5, min_samples_leaf=1",0.6957,0.0563,1
+Decision Tree,"max_depth=5, min_samples_leaf=2",0.6869,0.0492,2
+Decision Tree,"max_depth=3, min_samples_leaf=5",0.675,0.0281,3
+Decision Tree,"max_depth=None, min_samples_leaf=2",0.6704,0.0915,4
+Decision Tree,"max_depth=3, min_samples_leaf=10",0.6683,0.0619,5
+Decision Tree,"max_depth=8, min_samples_leaf=2",0.6652,0.084,6
+Decision Tree,"max_depth=5, min_samples_leaf=10",0.6623,0.0651,7
+Decision Tree,"max_depth=6, min_samples_leaf=10",0.6623,0.0651,7
+Decision Tree,"max_depth=8, min_samples_leaf=10",0.6623,0.0651,7
+Decision Tree,"max_depth=None, min_samples_leaf=10",0.6623,0.0651,7
+Decision Tree,"max_depth=4, min_samples_leaf=10",0.653,0.07,11
+Decision Tree,"max_depth=3, min_samples_leaf=2",0.6509,0.0654,12
+Decision Tree,"max_depth=3, min_samples_leaf=1",0.6509,0.0654,12
+Decision Tree,"max_depth=5, min_samples_leaf=5",0.6504,0.0888,14
+Decision Tree,"max_depth=6, min_samples_leaf=1",0.6355,0.0904,15
+Decision Tree,"max_depth=6, min_samples_leaf=5",0.6336,0.0797,16
+Decision Tree,"max_depth=None, min_samples_leaf=5",0.6285,0.0822,17
+Decision Tree,"max_depth=8, min_samples_leaf=5",0.6285,0.0822,17
+Decision Tree,"max_depth=8, min_samples_leaf=1",0.6274,0.103,19
+Decision Tree,"max_depth=4, min_samples_leaf=2",0.6244,0.0793,20
+Decision Tree,"max_depth=6, min_samples_leaf=2",0.6229,0.089,21
+Decision Tree,"max_depth=6, min_samples_leaf=20",0.622,0.0496,22
+Decision Tree,"max_depth=5, min_samples_leaf=20",0.622,0.0496,22
+Decision Tree,"max_depth=4, min_samples_leaf=20",0.622,0.0496,22
+Decision Tree,"max_depth=8, min_samples_leaf=20",0.622,0.0496,22
+Decision Tree,"max_depth=None, min_samples_leaf=20",0.622,0.0496,22
+Decision Tree,"max_depth=3, min_samples_leaf=20",0.622,0.0496,22
+Decision Tree,"max_depth=None, min_samples_leaf=1",0.621,0.1069,28
+Decision Tree,"max_depth=4, min_samples_leaf=1",0.6184,0.0898,29
+Decision Tree,"max_depth=2, min_samples_leaf=5",0.6096,0.0894,30
+Decision Tree,"max_depth=2, min_samples_leaf=10",0.6096,0.0894,30
+Decision Tree,"max_depth=2, min_samples_leaf=20",0.6082,0.092,32
+Decision Tree,"max_depth=4, min_samples_leaf=5",0.6032,0.0962,33
+Decision Tree,"max_depth=2, min_samples_leaf=1",0.5993,0.1081,34
+Decision Tree,"max_depth=2, min_samples_leaf=2",0.5993,0.1081,34
+Random Forest,"max_depth=3, min_samples_leaf=1, n_estimators=300",0.7263,0.0454,1
+Random Forest,"max_depth=8, min_samples_leaf=1, n_estimators=100",0.7237,0.0407,2
+Random Forest,"max_depth=3, min_samples_leaf=3, n_estimators=300",0.7196,0.0492,3
+Random Forest,"max_depth=8, min_samples_leaf=5, n_estimators=300",0.718,0.0385,4
+Random Forest,"max_depth=None, min_samples_leaf=5, n_estimators=300",0.718,0.0385,4
+Random Forest,"max_depth=3, min_samples_leaf=1, n_estimators=100",0.7179,0.0363,6
+Random Forest,"max_depth=3, min_samples_leaf=5, n_estimators=300",0.7165,0.0501,7
+Random Forest,"max_depth=5, min_samples_leaf=3, n_estimators=100",0.716,0.0173,8
+Random Forest,"max_depth=3, min_samples_leaf=3, n_estimators=100",0.7144,0.04,9
+Random Forest,"max_depth=None, min_samples_leaf=1, n_estimators=100",0.7135,0.0251,10
+Random Forest,"max_depth=3, min_samples_leaf=5, n_estimators=100",0.712,0.0392,11
+Random Forest,"max_depth=8, min_samples_leaf=1, n_estimators=300",0.7099,0.0323,12
+Random Forest,"max_depth=8, min_samples_leaf=3, n_estimators=300",0.7092,0.0169,13
+Random Forest,"max_depth=5, min_samples_leaf=5, n_estimators=100",0.7059,0.0317,14
+Random Forest,"max_depth=5, min_samples_leaf=5, n_estimators=300",0.7059,0.0317,14
+Random Forest,"max_depth=8, min_samples_leaf=5, n_estimators=100",0.704,0.0253,16
+Random Forest,"max_depth=None, min_samples_leaf=5, n_estimators=100",0.704,0.0253,16
+Random Forest,"max_depth=5, min_samples_leaf=1, n_estimators=300",0.7035,0.0307,18
+Random Forest,"max_depth=8, min_samples_leaf=3, n_estimators=100",0.7033,0.0204,19
+Random Forest,"max_depth=5, min_samples_leaf=1, n_estimators=100",0.7033,0.0304,20
+Random Forest,"max_depth=None, min_samples_leaf=3, n_estimators=300",0.7032,0.0145,21
+Random Forest,"max_depth=5, min_samples_leaf=3, n_estimators=300",0.702,0.0467,22
+Random Forest,"max_depth=None, min_samples_leaf=1, n_estimators=300",0.7007,0.0255,23
+Random Forest,"max_depth=None, min_samples_leaf=3, n_estimators=100",0.7,0.0196,24
+SVM,"C=0.1, gamma=0.3",0.7309,0.0365,1
+SVM,"C=3, gamma=0.01",0.7297,0.0388,2
+SVM,"C=1, gamma=0.003",0.7287,0.027,3
+SVM,"C=0.3, gamma=0.1",0.7284,0.028,4
+SVM,"C=10, gamma=0.003",0.728,0.0478,5
+SVM,"C=3, gamma=0.003",0.7276,0.0238,6
+SVM,"C=0.3, gamma=0.03",0.7272,0.0234,7
+SVM,"C=1, gamma=0.01",0.7259,0.0218,8
+SVM,"C=0.1, gamma=0.01",0.7256,0.0407,9
+SVM,"C=30, gamma=0.003",0.7243,0.0563,10
+SVM,"C=0.3, gamma=0.01",0.7232,0.0137,11
+SVM,"C=0.3, gamma=scale",0.7229,0.0331,12
+SVM,"C=0.1, gamma=0.03",0.7226,0.0344,13
+SVM,"C=0.3, gamma=0.003",0.7222,0.048,14
+SVM,"C=0.1, gamma=0.003",0.7222,0.048,14
+SVM,"C=10, gamma=0.01",0.7164,0.0541,16
+SVM,"C=0.3, gamma=0.3",0.7163,0.0291,17
+SVM,"C=30, gamma=0.01",0.715,0.0708,18
+SVM,"C=1, gamma=0.03",0.7144,0.038,19
+SVM,"C=0.1, gamma=scale",0.7116,0.033,20
+SVM,"C=1, gamma=scale",0.7106,0.0116,21
+SVM,"C=1, gamma=0.1",0.7099,0.0233,22
+SVM,"C=10, gamma=0.03",0.7091,0.0633,23
+SVM,"C=0.1, gamma=0.1",0.7032,0.0245,24
+SVM,"C=3, gamma=0.03",0.7012,0.0489,25
+SVM,"C=1, gamma=0.3",0.6962,0.0224,26
+SVM,"C=3, gamma=scale",0.691,0.0201,27
+SVM,"C=30, gamma=0.03",0.6752,0.0381,28
+SVM,"C=3, gamma=0.1",0.6697,0.0256,29
+SVM,"C=10, gamma=0.1",0.6696,0.0391,30
+SVM,"C=30, gamma=0.1",0.6649,0.0567,31
+SVM,"C=10, gamma=scale",0.6618,0.0709,32
+SVM,"C=3, gamma=0.3",0.6509,0.0293,33
+SVM,"C=30, gamma=scale",0.6223,0.0448,34
+SVM,"C=10, gamma=0.3",0.6043,0.06,35
+SVM,"C=30, gamma=0.3",0.6006,0.0702,36

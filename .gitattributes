@@ -1,0 +1,6 @@
+# Store text files with Linux (LF) line endings, the format Streamlit Cloud uses.
+* text=auto eol=lf
+# Binary files: never convert line endings or try to diff them.
+*.joblib binary
+*.png binary
+*.pdf binary

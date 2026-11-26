@@ -1,0 +1,19 @@
+# Virtual environment (recreate it with requirements-dev.txt)
+venv/
+.venv/
+# Python, Jupyter and tool caches
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+# Temporary file created by tests/test_app.py while it hides the model
+models/*.hidden
+# Streamlit secrets must never be committed (this app does not use any)
+.streamlit/secrets.toml
+# The proposal contains the team's names and student IDs. It is kept out of the
+# (public) repository; delete this line if you do want to publish it.
+proposal.pdf
+proposal.pdf.pdf
+
+# NOTE: data/, models/ and reports/ are deliberately NOT ignored -
+# the deployed app needs the dataset, the trained models and the figures.

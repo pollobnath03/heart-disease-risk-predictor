@@ -1,0 +1,42 @@
+{
+  "best_model": "Logistic Regression",
+  "selection_metric": "mean F1 over nested cross-validation on training data (outer 5-fold; GridSearchCV tuning in inner 5-fold)",
+  "features": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "thalach",
+    "exang",
+    "oldpeak"
+  ],
+  "models": [
+    "Logistic Regression",
+    "Decision Tree",
+    "Random Forest",
+    "SVM"
+  ],
+  "best_params": {
+    "Logistic Regression": "C=3",
+    "Decision Tree": "max_depth=5, min_samples_leaf=1",
+    "Random Forest": "max_depth=3, min_samples_leaf=1, n_estimators=300",
+    "SVM": "C=0.1, gamma=0.3"
+  },
+  "threshold_analysis": {
+    "model": "Logistic Regression",
+    "target_recall": 0.9,
+    "recall_threshold": 0.25,
+    "app_threshold": 0.5
+  },
+  "target": "target = 1 if num > 0 else 0",
+  "random_state": 42,
+  "n_train": 242,
+  "n_test": 61,
+  "class_counts": {
+    "0": 164,
+    "1": 139
+  },
+  "sklearn_version": "1.9.1"
+}
